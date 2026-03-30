@@ -1,0 +1,35 @@
+{
+  "name": "nyxis",
+  "version": "1.0.0",
+  "description": "AI-powered trading bot with React dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev:server": "nodemon server.js",
+    "dev:frontend": "vite",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:frontend\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/nyxis.test.js"
+  },
+  "dependencies": {
+    "@alpacahq/alpaca-trade-api": "^3.1.3",
+    "@anthropic-ai/sdk": "^0.39.0",
+    "bottleneck": "^2.19.5",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "concurrently": "^9.0.0",
+    "nodemon": "^3.1.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "vite": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
